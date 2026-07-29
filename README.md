@@ -405,6 +405,7 @@ See [Helpful Tools & Utilities](#helpful-tools-&-utilities) section for tools to
 
 <br />
 
+${ENTRY}
 ## 📊 <a name="data-visualization"></a>Data Visualization
 
 > Tools for creating and managing data visualizations. Enables generation of charts, graphs, and other visual representations of data.
